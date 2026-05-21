@@ -1,0 +1,13 @@
+El uso responsable de internet, el ser un buen ciudadano digital y trabajar con 
+herramientas como git, se unen en 3 valores principales, la honestidad, el oreden
+y el trabajo colaborativo. Para que una comunidad tenga la capacidad de funcionar
+de manera adecuada, las personas necesitan informarse con datos veridicos y evitar
+compartir informacion erronea que pueda provocar caos, o otro efecto negativo.
+
+En el mundo de la tecnologia, sucede algo muy similar. Cuando un grupo de personas
+trabaja con herramientas como git, cada miembro debe registrar sus cambios de forma
+ordenada explicando claramente que acciones tomo, y porque. Asi es como una sociedad
+logra avanzar con transparencia y comunicacion.
+
+La union de los esfuerzos de todos puede construir algo seguro y confiable si se
+desarrolla de manera adecuada.

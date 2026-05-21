@@ -1,0 +1,7 @@
+1. Buscar informacion
+2. Revisar la fuente
+3. Confirmar la noticia
+4. Comparar y leer el contenido
+5. Evaluar fechas y autores
+6. Analisar contenidos y tomar la decision de si pasa los filtros
+7. Compartir la noticia si estamos seguros
